@@ -1,4 +1,4 @@
-# PR title. 
+# PR title
 
 We want title of the pull request to reflect the following:
 1. the type of the issue eg `feat`, `fix`, `refactor`, `docs` etc
