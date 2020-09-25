@@ -12,7 +12,7 @@ In our project we use Redux. We also use `material-ui` and its internal `withSty
 
 Now let’s imagine we have a component called `Document`. This creates the following cases in terms of exporting and naming.
 
-### Component without `withStyles` and without `container`
+### Component without `withStyles` and without Redux `connect`
 
 In this case there is only one file, which would be named `Document.component.js`. From this file the exported React component would be exported as `const` and will called `Document`. 
 
