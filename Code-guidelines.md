@@ -25,7 +25,7 @@ Now let’s imagine we have a component called `Document`. This creates the foll
 
 ### Case 1. Component without `withStyles` and without Redux `connect`
 
-In this case there is only one file, which would be named `Document.component.js`. From this file the exported React component would be exported as `const` and will called `Document`. 
+In this case there is only one file, which would be named `Document.component.js`. From this file the exported React component will be exported as `const` and will called `Document`. 
 
 For instance
 ```
