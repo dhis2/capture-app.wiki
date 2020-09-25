@@ -65,9 +65,9 @@ export const DocumentComponent = (props) => <div>/* your JSX goes here */</div>
 // Document.container.js
 import { DocumentComponent } from './Document.component'
 
-/* your container logic goes*/
+/* your container logic goes here */
 
-export const Document = connect(/*arguments go here*/)(DocumentComponent)
+export const Document = connect(/* arguments go here */)(DocumentComponent)
 ```
 
 ### Case 4. Component `withStyles` and with Redux `connect`
@@ -92,9 +92,9 @@ export const DocumentComponent = withStyles(youStyles)(DoumentPlain)
 // Document.container.js
 import { DocumentComponent } from './Document.component'
 
-/* your container logic goes*/
+/* your container logic goes here */
 
-export const Document = connect(/*arguments go here*/)(DocumentComponent)
+export const Document = connect(/* arguments go here */)(DocumentComponent)
 ```
 
 ## Redux actions
