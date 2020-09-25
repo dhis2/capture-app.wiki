@@ -1,9 +1,16 @@
 # This is a place where the guidelines of our project are described.
 
 ## Exporting Javascript modules
-1. When there is a module living in a folder we would use an `index.js` file in the root of that folder to export the elements that will be used outside of the scope of the folder. For example if there is a method called `addDays` in the `dateUtilities` folder and we would like it to be used in another part of the software we would add an export in the `dateUtilities/index.js` file. Exporting from the `index.js` file will allow the developers to create a boarder between the module and the rest of the application.
 
-2. When there are elements exported in an `index.js` file as mentioned above we would like to name the uniquely.  For example in a scenario where we are export from the `RegisterEvent/index.js` an object that is holding the `actionTypes`, we would export the element with a unique name that reflects the corelation between the `actionsTypes` and the `RegisterEvent` eg `registerEventActionTypes`. Unique name will allow the developers to better search and find where those elements are used in the rest of the codebase.
+### Export all the modules from the `index.js` file
+When there is a module living in a folder we would use an `index.js` file in the root of that folder to export the elements that will be used outside of the scope of the folder. 
+
+For example if there is a method called `addDays` in the `dateUtilities` folder and we would like it to be used in another part of the software we would add an export in the `dateUtilities/index.js` file. Exporting from the `index.js` file will allow the developers to create a boarder between the module and the rest of the application.
+
+### Use unique names 
+When there are elements exported in an `index.js` file as mentioned above we would like to name the uniquely.  
+
+For example in a scenario where we are export from the `RegisterEvent/index.js` an object that is holding the `actionTypes`, we would export the element with a unique name that reflects the correlation between the `actionsTypes` and the `RegisterEvent` eg `registerEventActionTypes`. Unique name will allow the developers to better search and find where those elements are used in the rest of the codebase.
 
 ## Exporting React components
 
@@ -12,7 +19,7 @@ In our project we use Redux. We also use `material-ui` and its internal `withSty
 
 Now let’s imagine we have a component called `Document`. This creates the following cases in terms of exporting and naming.
 
-### Component without `withStyles` and without Redux `connect`
+### Case 1. Component without `withStyles` and without Redux `connect`
 
 In this case there is only one file, which would be named `Document.component.js`. From this file the exported React component would be exported as `const` and will called `Document`. 
 
@@ -21,7 +28,7 @@ For instance
 export const Document = (props) => <div>/* your JSX goes here */</div> 
 ```
 
-### Component `withStyles` but without Redux `connect`
+### Case 2. Component `withStyles` but without Redux `connect`
 
 Since there is no Redux connected to the component there is also _no_ `Document.container.js` file. This leaves us again with one file which will be named again `Document.component.js`. From there the exported React component will be called _again_ `Document`. 
 
@@ -36,7 +43,7 @@ export const Document = withStyles(youStyles)(DoumentPlain)
 ```
 
 
-### Component without `withStyles` but with Redux `connect`
+### Case 3. Component without `withStyles` but with Redux `connect`
 
 In this case we use two files. One called `Document.container.js` where all the Redux related logic lies. The other one is called `Document.component.js` and is where the React component lies.
 
@@ -59,7 +66,7 @@ import { DocumentComponent } from './Document.component'
 export const Document = connect(/*arguments go here*/)(DocumentComponent)
 ```
 
-### Component `withStyles` and with Redux `connect`
+### Case 4. Component `withStyles` and with Redux `connect`
 
 In this case again we use two files. One called `Document.container.js` where all the Redux related logic lies. The other one is called `Document.component.js` and is where the React component lies.
 
