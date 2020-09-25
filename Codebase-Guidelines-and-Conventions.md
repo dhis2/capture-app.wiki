@@ -1,4 +1,4 @@
-# This is a place where the guidelines of our project are described.
+# This is the place where Guidelines and Conventions of the project are captured.
 
 ## Exporting Javascript modules
 
