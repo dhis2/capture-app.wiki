@@ -76,7 +76,7 @@ In this case again we use two files. One called `Document.container.js` where al
 
 Same as in the previous case, from the `Document.container.js` the component which will be used around the project is exported. In our example this component will be named as always `Document` and is exported as a `const`.
 
-Now the `Document.component.js` exports one React component called `DocumentComponent`. This is then imported in the `Document.container.js`. 
+The `Document.component.js` exports one React component called `DocumentComponent`. This is then imported in the `Document.container.js`. 
 
 The difference in this case lies in the internals of the `Document.component.js` file. In the file there is another React component. This one is not exported but is wrapped in the `withStyles` high order function. We name this component `DocumentPlain`.
 
