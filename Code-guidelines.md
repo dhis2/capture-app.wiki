@@ -25,7 +25,7 @@ Now let’s imagine we have a component called `Document`. This creates the foll
 
 ### Case 1. Component without `withStyles` and without Redux `connect`
 
-In this case there is only one file, which would be named `Document.component.js`. From this file the exported React component will be exported as `const` and will called `Document`. 
+In this case there is only one file, which would be named `Document.component.js`. From this file the exported React component will be exported as a `const` and will called `Document`. 
 
 For instance
 ```
@@ -34,7 +34,7 @@ export const Document = (props) => <div>/* your JSX goes here */</div>
 
 ### Case 2. Component `withStyles` but without Redux `connect`
 
-Since there is no Redux connected to the component there is also _no_ `Document.container.js` file. This leaves us again with one file which will be named again `Document.component.js`. From there the exported React component will be called _again_ `Document`. 
+Since there is no Redux connected to the component there is also _no_ `Document.container.js` file. This leaves us again with one file which will be named again `Document.component.js`. And the exported component will be called again `Document`. 
 
 The difference in this case lies in the internals of the `Document.component.js` file. In the file there is another React component. This one is not exported but is wrapped in the `withStyles` high order function. We name this component `DocumentPlain`.
 
