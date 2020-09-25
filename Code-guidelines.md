@@ -7,7 +7,7 @@ When there is a module living in a folder we would use an `index.js` file in the
 
 For example if there is a method called `addDays` in the `dateUtilities` folder and we would like it to be used in another part of the software we would add an export in the `dateUtilities/index.js` file. 
 
-Exporting from the `index.js` file will allow the developers to create a boarder between the module and the rest of the application.
+Exporting from the `index.js` file will allow the developers to create a border between the module and the rest of the application.
 
 ### Use unique names 
 When there are elements exported in an `index.js` file as mentioned above we would like to name the uniquely.  
