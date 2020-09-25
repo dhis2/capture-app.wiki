@@ -74,7 +74,7 @@ export const Document = connect(/*arguments go here*/)(DocumentComponent)
 
 In this case again we use two files. One called `Document.container.js` where all the Redux related logic lies. The other one is called `Document.component.js` and is where the React component lies.
 
-Same as in the previous case, from the `Document.container.js` the "final" component which will be used around the project is exported. In our example this component will be named as always `Document` and is exported as a `const`.
+Same as in the previous case, from the `Document.container.js` the component which will be used around the project is exported. In our example this component will be named as always `Document` and is exported as a `const`.
 
 Now the `Document.component.js` exports one React component called `DocumentComponent`. This is then imported in the `Document.container.js`. 
 
