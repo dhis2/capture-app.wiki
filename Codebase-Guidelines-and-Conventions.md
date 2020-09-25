@@ -98,6 +98,13 @@ export const Document = connect(/* arguments go here */)(DocumentComponent)
 ```
 
 ## Redux actions
-1. Name each action type (constant) as `<NOUN>_<VERB>` with the present tense. This makes sense in the perspective of namespacing and sorting your reducers. Use PascalCase for the action type value. For example: `TEMPLATE_ADD: 'TemplateAdd'`.
 
-2. Name each action creator as `<verb><Noun>`. Why? As a convention to clearly identify what type of function it is. For example: `addTemplate`
+### Naming Actions constant
+Name each action type (constant) as `<NOUN>_<VERB>` with the present tense. 
+
+This makes sense in the perspective of namespacing and sorting your reducers. Use PascalCase for the action type value. For example: `TEMPLATE_ADD: 'TemplateAdd'`.
+
+### Name Action creator functions
+Name each action creator as `<verb><Noun>`. 
+
+Why? As a convention to clearly identify what type of function it is. For example: `addTemplate`
