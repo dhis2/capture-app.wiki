@@ -53,7 +53,7 @@ In this case we use two files. One called `Document.container.js` where all the 
 
 From the `Document.container.js` the component which will be used all around the project is exported. In our example this component will be named again `Document` and as always is exported as a `const`.
 
-Now the `Document.component.js` exports one React component called `DocumentComponent` This is then imported in the `Document.container.js`. 
+The `Document.component.js` exports one React component called `DocumentComponent`. This is then imported in the `Document.container.js`. 
 
 For instance
 
