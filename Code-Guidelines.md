@@ -108,3 +108,9 @@ This makes sense in the perspective of namespacing and sorting your reducers. Us
 Name each action creator as `<verb><Noun>`. 
 
 Why? As a convention to clearly identify what type of function it is. For example: `addTemplate`
+
+## Flow types
+
+### Organising types
+
+Each concept (e.g. `WorkingLists`) exposes its types to the outside "world" through the index file in the base folder. Within the concept file structure, each folder can have its own `types` subfolder. This subfolder contains types "accessible" from the base folder and its children. The ´types´ folder should include an index file, giving the developer the freedom to organize the types into files in whatever pattern they see fit. In addition, each file can have its own correlated type file (e.g. components).
