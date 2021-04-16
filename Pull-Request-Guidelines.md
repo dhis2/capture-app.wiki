@@ -10,4 +10,20 @@ An example of such a title would be `fix: DHIS2-8519 field validation bug …`. 
 
 # Merge agreements
 
-1. Best case scenario you want all the checks to be green. There are some cases that this might not be feasible like cypress test failure because of api issues. to be continued. 
+### Developers review
+You need at least one approval to merge the PR.
+
+### CI Checks
+Best case scenario - all the checks are green. 
+
+There are some cases that this might not be feasible.
+The Cypress end-to-end tests run against a real backend instance. If the API has bugs then Cypress tests may fail. We keep track of Cypress known issues in the below table.
+
+| Jira ticket | Known fail    | 
+| ------------|:-------------:| 
+| [DHIS2-10752](https://jira.dhis2.org/browse/DHIS2-10752) | User interacts with event working lists -> Ensure sharing settings are preserved when updating a working list| 
+|     ...     |      ...         | 
+
+### PR Previews
+TODO
+
