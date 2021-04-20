@@ -9,9 +9,10 @@ An example of such a title would be `fix: DHIS2-8519 field validation bug …`. 
 
 # Indicate that your PR is ready for review
 
-When a PR os Open ![open pull request](https://prnt.sc/11r6nyt) _and_ has reviewers assigned to it, it is indicated that it is ready for review.
+When a PR os Open ![image](https://user-images.githubusercontent.com/4181674/115400565-57f01f00-a1e1-11eb-879e-462ee343fcf4.png)
+ _and_ has reviewers assigned to it, it is indicated that it is ready for review.
 
-In case a PR is on Draft stage ![draft PR](https://prnt.sc/11r6nyt), it is indicated that the PR is not ready to be reviewed. This is the case even when reviewers have been assigned to it.
+In case a PR is on Draft stage ![image](https://user-images.githubusercontent.com/4181674/115400512-47d83f80-a1e1-11eb-8515-61dff5847637.png), it is indicated that the PR is not ready to be reviewed. This is the case even when reviewers have been assigned to it.
 
 # Merge agreements
 
