@@ -7,6 +7,11 @@ We want title of the pull request to reflect the following:
 
 An example of such a title would be `fix: DHIS2-8519 field validation bug …`. By doing so we will have a clear history on the `master` branch.
 
+# Indicate that your PR is ready for review
+
+When a PR os Open ![open pull request](https://prnt.sc/11r6nyt) _and_ has reviewers assigned to it, it is indicated that it is ready for review.
+
+In case a PR is on Draft stage ![draft PR](https://prnt.sc/11r6nyt), it is indicated that the PR is not ready to be reviewed. This is the case even when reviewers have been assigned to it.
 
 # Merge agreements
 
