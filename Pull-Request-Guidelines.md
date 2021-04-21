@@ -28,10 +28,11 @@ Best case scenario - all the checks are green.
 There are some cases that this might not be feasible.
 The Cypress end-to-end tests run against a real backend instance. If the API has bugs then Cypress tests may fail. We keep track of Cypress known issues in the below table.
 
-| Jira ticket | Known fail    | 
-| ------------|:-------------:| 
-| [DHIS2-10752](https://jira.dhis2.org/browse/DHIS2-10752) | User interacts with event working lists -> Ensure sharing settings are preserved when updating a working list| 
-|     ...     |      ...         | 
+| Jira ticket | Known fail    | Version | 
+| ------------|:-------------:|:-------------:|
+|[DHIS2-10752](https://jira.dhis2.org/browse/DHIS2-10752)| User interacts with event working lists -> Ensure sharing settings are preserved when updating a working list| v37, v36 |
+|             | User interacts with search page -> Fallback search excludes attributes that are not relevant in the tetype scope | v36 |
+
 
 ### PR Previews
 TODO
