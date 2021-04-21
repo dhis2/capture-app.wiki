@@ -31,7 +31,6 @@ The Cypress end-to-end tests run against a real backend instance. If the API has
 | Jira ticket | Known fail    | Version | 
 | ------------|:-------------:|:-------------:|
 |[DHIS2-10752](https://jira.dhis2.org/browse/DHIS2-10752)| User interacts with event working lists -> Ensure sharing settings are preserved when updating a working list| v37, v36 |
-|             | User interacts with search page -> Fallback search excludes attributes that are not relevant in the tetype scope | v36 |
 
 
 ## PR Previews
