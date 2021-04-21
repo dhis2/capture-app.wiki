@@ -19,21 +19,21 @@ In case a PR is on Draft stage, it is indicated that the PR is not ready to be r
 
 # Merge agreements
 
-### Developers review
+## Developers review
 You need at least one approval to merge the PR.
 
-### CI Checks
+## CI Checks
 Best case scenario - all the checks are green. 
 
 There are some cases that this might not be feasible.
-The Cypress end-to-end tests run against a real backend instance. If the API has bugs then Cypress tests may fail. We keep track of Cypress known issues in the below table.
-
+The Cypress end-to-end tests run against a real backend instance. If the API has bugs then Cypress tests may fail.
+### Cypress known issues
 | Jira ticket | Known fail    | Version | 
 | ------------|:-------------:|:-------------:|
 |[DHIS2-10752](https://jira.dhis2.org/browse/DHIS2-10752)| User interacts with event working lists -> Ensure sharing settings are preserved when updating a working list| v37, v36 |
 |             | User interacts with search page -> Fallback search excludes attributes that are not relevant in the tetype scope | v36 |
 
 
-### PR Previews
+## PR Previews
 TODO
 
