@@ -22,6 +22,9 @@ In case a PR is on Draft stage, it is indicated that the PR is not ready to be r
 ## Developers review
 You need at least one approval to merge the PR.
 
+## Resolve conversation
+The person that started the comment is in charge to click the "Resolve conversation" button once a solution was agreed upon and/or implemented. 
+
 ## CI Checks
 Best case scenario - all the checks are green. 
 
