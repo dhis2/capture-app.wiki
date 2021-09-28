@@ -33,6 +33,16 @@ The Cypress end-to-end tests run against a real backend instance. If the API has
 ### Cypress known issues
 | Jira ticket | Known fail    | Version | 
 | ------------|:-------------:|:-------------:|
+| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> User opens the default working list for an event program | all |
+| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show only events assigned to anyone using the predefined working list | all |
+| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show only events assigned to anyone using the filter | all |
+| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show only active events assigned to anyone using the filter | all |
+| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show only events where age is between 10 and 20 using the filter | all |
+| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show next page | all |
+| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show next page then previous page | all |
+| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show next page then first page | all |
+| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show 10 rows per page | all |
+| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show events ordered ascendingly by report date | all |
 
 ## PR Previews
 TODO
