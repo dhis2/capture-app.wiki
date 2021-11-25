@@ -33,16 +33,28 @@ The Cypress end-to-end tests run against a real backend instance. If the API has
 ### Cypress known issues
 | Jira ticket | Known fail    | Version | 
 | ------------|:-------------:|:-------------:|
-| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> User opens the default working list for an event program | all |
-| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show only events assigned to anyone using the predefined working list | all |
-| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show only events assigned to anyone using the filter | all |
-| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show only active events assigned to anyone using the filter | all |
-| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show only events where age is between 10 and 20 using the filter | all |
-| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show next page | all |
-| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show next page then previous page | all |
-| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show next page then first page | all |
-| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show 10 rows per page | all |
-| https://jira.dhis2.org/browse/TECH-700 | User interacts with event working lists -> Show events ordered ascendingly by report date | all |
+| TODO | User interacts with event working lists -> User opens the default working list for an event program | all |
+| TODO | User interacts with event working lists -> Show only events where age is between 10 and 20 using the filter | all |
+| TODO | User interacts with event working lists -> Show next page | all |
+| TODO | User interacts with event working lists -> Show next page then previous page | all |
+| TODO | User interacts with event working lists -> Show next page then first page | all |
+| TODO | User interacts with event working lists -> Show 10 rows per page | all |
+| TODO | User interacts with event working lists -> Show events ordered ascendingly by report date | all |
+| | | |
+| TODO | User interacts with tei working lists -> User opens the default working list for a tracker program | all |
+| TODO | User interacts with tei working lists -> Show only teis with completed enrollments using the predefined working list | all |
+| TODO | User interacts with tei working lists -> Show only teis with completed enrollments using the filter | all |
+| TODO | User interacts with tei working lists -> Show only teis with active enrollments and unassinged events using the filter | all |
+| TODO | User interacts with tei working lists -> Show only teis with first name containig John using the filter | all |
+| TODO | User interacts with tei working lists -> Show next page | all |
+| TODO | User interacts with tei working lists -> Show next page then previous page | all |
+| TODO | User interacts with tei working lists -> Show next page then first page | all |
+| TODO | User interacts with tei working lists -> Show 10 rows per page | all |
+| TODO | User interacts with tei working lists -> Show teis ordered ascendingly by first name | all |
+| | | |
+| TODO | User interacts with Stages and Events Widget -> User can view the list of events | all |
+| | | |
+| TODO | User interacts with Enrollment event page-> User can navigate back and forward between the enrollment event edit page and the enrollment page | all |
 
 ## PR Previews
 TODO
