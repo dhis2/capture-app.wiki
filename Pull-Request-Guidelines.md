@@ -26,35 +26,27 @@ You need at least one approval to merge the PR.
 The reviewer is in charge to click the "Resolve conversation" button once a solution was agreed upon and/or implemented. 
 
 ## CI Checks
-Best case scenario - all the checks are green. 
-
-There are some cases that this might not be feasible.
 The Cypress end-to-end tests run against a real backend instance. If the API has bugs then Cypress tests may fail.
-### Cypress known issues
+
+All Cypress tests need to pass for the app to be published.
+
+### Cypress tests to follow up on (the tests are commented out from our code base) 
 | Jira ticket | Known fail    | Version | 
 | ------------|:-------------:|:-------------:|
-| TODO | User interacts with event working lists -> User opens the default working list for an event program | all |
-| TODO | User interacts with event working lists -> Show only events where age is between 10 and 20 using the filter | all |
-| TODO | User interacts with event working lists -> Show next page | all |
-| TODO | User interacts with event working lists -> Show next page then previous page | all |
-| TODO | User interacts with event working lists -> Show next page then first page | all |
-| TODO | User interacts with event working lists -> Show 10 rows per page | all |
-| TODO | User interacts with event working lists -> Show events ordered ascendingly by report date | all |
+| TECH-862 | User interacts with tei working lists -> User opens the default working list for a tracker program | all |
+| TECH-862 | User interacts with tei working lists -> Show only teis with completed enrollments using the predefined working list | all |
+| TECH-862 | User interacts with tei working lists -> Show only teis with completed enrollments using the filter | all |
+| TECH-862 | User interacts with tei working lists -> Show only teis with active enrollments and unassinged events using the filter | all |
+| TECH-862 | User interacts with tei working lists -> Show only teis with first name containig John using the filter | all |
+| TECH-862 | User interacts with tei working lists -> Show next page | all |
+| TECH-862 | User interacts with tei working lists -> Show next page then previous page | all |
+| TECH-862 | User interacts with tei working lists -> Show next page then first page | all |
+| TECH-862 | User interacts with tei working lists -> Show 10 rows per page | all |
+| TECH-862 | User interacts with tei working lists -> Show teis ordered ascendingly by first name | all |
 | | | |
-| TODO | User interacts with tei working lists -> User opens the default working list for a tracker program | all |
-| TODO | User interacts with tei working lists -> Show only teis with completed enrollments using the predefined working list | all |
-| TODO | User interacts with tei working lists -> Show only teis with completed enrollments using the filter | all |
-| TODO | User interacts with tei working lists -> Show only teis with active enrollments and unassinged events using the filter | all |
-| TODO | User interacts with tei working lists -> Show only teis with first name containig John using the filter | all |
-| TODO | User interacts with tei working lists -> Show next page | all |
-| TODO | User interacts with tei working lists -> Show next page then previous page | all |
-| TODO | User interacts with tei working lists -> Show next page then first page | all |
-| TODO | User interacts with tei working lists -> Show 10 rows per page | all |
-| TODO | User interacts with tei working lists -> Show teis ordered ascendingly by first name | all |
+| TECH-862 | User interacts with Stages and Events Widget -> User can view the list of events | all |
 | | | |
-| TODO | User interacts with Stages and Events Widget -> User can view the list of events | all |
-| | | |
-| TODO | User interacts with Enrollment event page-> User can navigate back and forward between the enrollment event edit page and the enrollment page | all |
+| TECH-862 | User interacts with Enrollment event page-> User can navigate back and forward between the enrollment event edit page and the enrollment page | all |
 
 ## PR Previews
 TODO
