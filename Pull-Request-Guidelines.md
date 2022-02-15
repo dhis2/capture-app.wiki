@@ -47,7 +47,9 @@ All Cypress tests need to pass for the app to be published.
 | TECH-862 | User interacts with Stages and Events Widget -> User can view the list of events | 38 |
 | | | |
 | TECH-862 | User interacts with Enrollment event page-> User can navigate back and forward between the enrollment event edit page and the enrollment page | 38 |
-
+| DHIS2-12620 | User interacts with event working lists -> Show only events assigned to anyone using the predefined working list | 38 |
+| DHIS2-12620 | User interacts with event working lists -> Show only events assigned to anyone using the filter | 38 |
+| DHIS2-12620 | User interacts with event working lists -> Show only active events assigned to anyone using the filter | 38 |
 ## PR Previews
 TODO
 
