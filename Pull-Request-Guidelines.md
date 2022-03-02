@@ -33,16 +33,16 @@ All Cypress tests need to pass for the app to be published.
 ### Cypress tests to follow up on (the tests are commented out from our code base) 
 | Jira ticket | Known fail    | Version | 
 | ------------|:-------------:|:-------------:|
-| TECH-862 | User interacts with tei working lists -> User opens the default working list for a tracker program | 38 |
-| TECH-862 | User interacts with tei working lists -> Show only teis with completed enrollments using the predefined working list | 38 |
-| TECH-862 | User interacts with tei working lists -> Show only teis with completed enrollments using the filter | 38 |
-| TECH-862 | User interacts with tei working lists -> Show only teis with active enrollments and unassinged events using the filter | 38 |
-| TECH-862 | User interacts with tei working lists -> Show only teis with first name containig John using the filter | 38 |
-| TECH-862 | User interacts with tei working lists -> Show next page | 38 |
-| TECH-862 | User interacts with tei working lists -> Show next page then previous page | 38 |
-| TECH-862 | User interacts with tei working lists -> Show next page then first page | 38 |
-| TECH-862 | User interacts with tei working lists -> Show 10 rows per page | 38 |
-| TECH-862 | User interacts with tei working lists -> Show teis ordered ascendingly by first name | 38 |
+| TECH-862 | User interacts with tei working lists -> User opens the default working list for a tracker program | 38, 36 |
+| TECH-862 | User interacts with tei working lists -> Show only teis with completed enrollments using the predefined working list | 38, 36 |
+| TECH-862 | User interacts with tei working lists -> Show only teis with completed enrollments using the filter | 38, 36 |
+| TECH-862 | User interacts with tei working lists -> Show only teis with active enrollments and unassinged events using the filter | 38, 36 |
+| TECH-862 | User interacts with tei working lists -> Show only teis with first name containig John using the filter | 38, 36 |
+| TECH-862 | User interacts with tei working lists -> Show next page | 38, 36 |
+| TECH-862 | User interacts with tei working lists -> Show next page then previous page | 38, 36 |
+| TECH-862 | User interacts with tei working lists -> Show next page then first page | 38, 36 |
+| TECH-862 | User interacts with tei working lists -> Show 10 rows per page | 38, 36 |
+| TECH-862 | User interacts with tei working lists -> Show teis ordered ascendingly by first name | 38, 36 |
 | | | |
 | TECH-862 | User interacts with Stages and Events Widget -> User can view the list of events | 38 |
 | | | |
