@@ -1,26 +1,17 @@
 # PR title
 
-We want title of the pull request to reflect the following:
-1. the type of the issue eg `feat`, `fix`, `refactor`, `docs` etc
-2. the Jira issue number eg `DHIS2-XXXX`
-3. the description of the issue. 
+The title of the pull request needs to follow the [commitlint](https://github.com/conventional-changelog/commitlint/#what-is-commitlint) pattern. You also need to add the Jira issue number [DHIS2-XXXXX]. An example of such a title would be 
+- `fix: [DHIS2-8519] field validation bug …`. 
 
-An example of such a title would be `fix: DHIS2-8519 field validation bug …`. By doing so we will have a clear history on the `master` branch.
-
-# Indicate that your PR is ready for review
-
-## Open PRs 
-![image](https://user-images.githubusercontent.com/4181674/115400565-57f01f00-a1e1-11eb-879e-462ee343fcf4.png)
-When a PR os Open _and_ has reviewers assigned to it, it is indicated that it is ready for review.
-
-## Draft PRs
-![image](https://user-images.githubusercontent.com/4181674/115400512-47d83f80-a1e1-11eb-8515-61dff5847637.png)
-In case a PR is on Draft stage, it is indicated that the PR is not ready to be reviewed. This is the case even when reviewers have been assigned to it.
+By doing so we will have a clear history on the `master` branch. 
 
 # Merge agreements
 
 ## Developers review
-You need at least one approval to merge the PR.
+You need at least one approval from the developers.
+
+## QA review
+You need at least one approval from the QA team to merge the PR. 
 
 ## Resolve conversation
 The reviewer is in charge to click the "Resolve conversation" button once a solution was agreed upon and/or implemented. 
@@ -51,6 +42,5 @@ All Cypress tests need to pass for the app to be published.
 | DHIS2-12620 | User interacts with event working lists -> Show only events assigned to anyone using the filter | 38 |
 | DHIS2-12620 | User interacts with event working lists -> Show only active events assigned to anyone using the filter | 38 |
 | DHIS2-13287 | Smoke test login with different users -> Login with user english (todo rollback the commit [608ba6053aa588f56a05070e7a1f26cd6eae2768](https://github.com/dhis2/capture-app/commit/608ba6053aa588f56a05070e7a1f26cd6eae2768) ) | 39|
-## PR Previews
-TODO
+
 
