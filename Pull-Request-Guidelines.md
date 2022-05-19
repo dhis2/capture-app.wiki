@@ -11,7 +11,7 @@ By doing so we will have a clear history on the `master` branch.
 You need at least one approval from the developers.
 
 ## QA review
-You need at least one approval from the QA team to merge the PR. See more details on the [Testing and QA workflow](https://github.com/dhis2/capture-app/wiki/Testing-and-QA-workflow)
+You need at least one approval from the QA. See more details on the [Testing and QA workflow](https://github.com/dhis2/capture-app/wiki/Testing-and-QA-workflow)
 
 ## Resolve conversation
 The reviewer is in charge to click the "Resolve conversation" button once a solution was agreed upon and/or implemented. 
