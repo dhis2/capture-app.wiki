@@ -1,3 +1,5 @@
+As part of the capture-app continuous deploy and release process, we need to ensure that all PRs are tested by QA before we merge them. Some exceptions to the default process are Dependabot PRs, Transfix PRs, and PR which made no changes to the logic of the app. 
+
 ## The workflow after the PR review is complete 
 
 ### Successful testing
