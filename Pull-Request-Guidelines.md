@@ -42,5 +42,5 @@ All Cypress tests need to pass for the app to be published.
 | DHIS2-12620 | User interacts with event working lists -> Show only events assigned to anyone using the filter | 38 |
 | DHIS2-12620 | User interacts with event working lists -> Show only active events assigned to anyone using the filter | 38 |
 | DHIS2-13287 | Smoke test login with different users -> Login with user english (todo rollback the commit [608ba6053aa588f56a05070e7a1f26cd6eae2768](https://github.com/dhis2/capture-app/commit/608ba6053aa588f56a05070e7a1f26cd6eae2768) ) | 39|
-
+| TECH-1345 | Main page > Having a program preselected, select an org unit which does not contain the program | 38, 39|
 
