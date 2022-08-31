@@ -39,6 +39,5 @@ All Cypress tests need to pass for the app to be published.
 | | | |
 | TECH-862 | User interacts with Enrollment event page-> User can navigate back and forward between the enrollment event edit page and the enrollment page | 38 |
 | DHIS2-13287 | Smoke test login with different users -> Login with user english (todo rollback the commit [608ba6053aa588f56a05070e7a1f26cd6eae2768](https://github.com/dhis2/capture-app/commit/608ba6053aa588f56a05070e7a1f26cd6eae2768) ) | 39|
-| TECH-1345 | Main page > Having a program preselected, select an org unit which does not contain the program | 38, 39|
 | DHIS2-13676 | User interacts with event working lists -> Show only events where age is between 10 and 20 using the filter | 38, 39 |
 | DHIS2-13676 | User interacts with event working lists -> Ensure sharing settings are preserved when updating a working list | 38, 39 |
