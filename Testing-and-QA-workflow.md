@@ -1,18 +1,31 @@
-As part of the capture-app continuous deploy and release process, we need to ensure that all PRs are tested by QA before we merge them. Some exceptions to the default process are Dependabot PRs, Transfix PRs, and PR which made no changes to the logic of the app. 
+After a PR has been approved, the testing stage begins. The process for testing (after migrating to continuous delivery) is as follows.
 
-## The workflow after the PR review is complete 
+# The default procedure
 
-### Successful testing
-1. Dev adds “preview” label to the PRs (including backports) and advances the JIRA-ticket to “testing”. When advancing the JIRA-ticket to “testing” we should assign it to someone. Most of the time this someone is Geetha. One exception is when Gintare made the ticket, then it makes sense to assign it to her.  
+1. Run Cypress tests against applicable backend versions and deploy preview
 
-1. QA will do their testing. If successful, they will assign the ticket back to the dev and add a comment (about the successful testing) 
+For PRs that will be merged to master (either directly or through a temporary branch), the default procedure is to add the "testing" label to the PR. This will execute the Cypress tests against applicable backend versions and deploy a build to Netlify. Applicable backend versions in this context is all backend versions the app is compatible with, apart from the latest dev version (the tests are already running against dev when pushing new commits).
 
-1. Dev will merge the PRs (including backports) and finally set the JIRA-ticket to “Done”. 
+The app will be deployed to Netlify no matter if the tests are successful or not. It will be up to the dev to decide whether to wait for successful Cypress tests before moving on to step 2 (in theory it makes sense to only deploy up on successful Cypress testing, but we opted not to add another wait period for the dev here. The failed tests will be caught eventually).
 
- 
-### Needs update
-If QA finds that a PR needs an update in step 2, they will set the JIRA-ticket to “Needs update” and assign the ticket to the dev. Dev will do her/his magic. After completing the magic (PR ready for re-testing), the dev should:  
+For backport PRs, you should add the "preview" label to deploy to Netlify (There is no additional backends to run Cypress tests against).
 
-1. Remove and then re-add  the “preview” label (to redeploy the app to Netlify)  
+2. Move JIRA-ticket to testing
 
-1. Once again advance the JIRA-ticket to “re-testing”. 
+After all PRs have been dealt with in the previous step (including backports), Move the JIRA-ticket to testing and assign it to QA (Geetha).
+
+3.1 Successful QA testing
+
+QA will assign the ticket back to the dev and add a comment (about the successful testing). Dev will merge the PRs (including backports) and finally set the JIRA-ticket to “Done”.
+
+3.2 Unsuccessful QA testing / Needs update
+
+If QA finds that an update is needed, they will set the JIRA-ticket to “Needs update” and assign the ticket to the dev. Dev will make the required fixes and restart from step 1 (with the difference being that the labels will have to be removed and re-added to trigger a workflow and the JIRA-ticket is moved to "retesting" instead of "testing")
+
+# Optional labels
+
+There are some optional labels that can be used.
+
+"e2e-tests": Will trigger the Cypress tests only.
+"skip-e2e-tests": You can choose to opt-out from Cypress testing. You would NOT normally do this, but there are some valid use-cases for this. For example, if up on running successful tests you push a new commit, the successful test results will be invalidated. If you only made a minor change to non-production code, it might not be useful to rerun all the tests.
+"preview": The default label used for backports, but also available when merging to master. Will deploy to Netlify.
