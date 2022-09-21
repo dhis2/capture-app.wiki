@@ -24,7 +24,10 @@ If QA finds that an update is needed, they will set the JIRA-ticket to “Needs 
 
 # Exceptions
 
+Dependabot PRs: Normally we don't move these through QA, but we should run Cypress tests on them.
+Transfix PRs: Automatically merged without additional Cypress- or QA-testing.
 
+In addition, some PRs that don't touch production code can be exempted from testing. We will use the devs judgement here.
 
 # Optional labels
 
