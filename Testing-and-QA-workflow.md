@@ -20,7 +20,7 @@ QA will assign the ticket back to the dev and add a comment (about the successfu
 
 ### 3.2 Unsuccessful QA testing / Needs update
 
-If QA finds that an update is needed, they will set the JIRA-ticket to “Needs update” and assign the ticket to the dev. Dev will make the required fixes and restart from step 1 (with the difference being that the labels will have to be removed and re-added to trigger a workflow run and the JIRA-ticket is moved to "retesting" instead of "testing")
+If QA finds that an update is needed, they will set the JIRA-ticket to “Needs update” and assign the ticket to the dev. Dev will make the required fixes and restart from step 1 (with the difference being that the labels will have to be removed and re-added to trigger a workflow run and the JIRA-ticket should be moved to "retesting" instead of "testing")
 
 # Exceptions
 
