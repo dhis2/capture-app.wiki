@@ -25,4 +25,5 @@ All Cypress tests need to pass for the app to be published.
 | Jira ticket | Known fail | Version | Cause (backend, frontend, test) |
 | ------------|:-------------:|:-------------:|:-------------:|
 | DHIS2-13676 | User interacts with event working lists -> Show only events where age is between 10 and 20 using the filter | 38, 39 | Backend 
-| DHIS2-13799 | Developer facing tests for user interaction with Tei working lists -> Show teis ordered descendingly by first name  | 38, 39 | Backend 
+| DHIS2-13799 | Developer facing tests for user interaction with Tei working lists -> Show teis ordered descendingly by first name  | 38, 39 | Backend |
+| DHIS2-13960 | User interacts with tei working lists -> Show only teis with active enrollments and unassinged events using the filter | 39 | Backend 
