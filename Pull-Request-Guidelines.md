@@ -27,4 +27,3 @@ All Cypress tests need to pass for the app to be published.
 | DHIS2-13676 | User interacts with event working lists -> Show only events where age is between 10 and 20 using the filter | 38, 39 | Backend 
 | DHIS2-13799 | Developer facing tests for user interaction with Tei working lists -> Show teis ordered descendingly by first name  | 38, 39 | Backend |
 | DHIS2-13960 | User interacts with tei working lists -> Show only teis with active enrollments and unassinged events using the filter | 39 | Backend
-| DHIS2-14301 | User interacts with Enrollment event page view/edit form -> User can update schedule date for a scheduled event | 38,39,40 | Frontend? 
