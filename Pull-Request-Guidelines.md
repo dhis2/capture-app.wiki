@@ -24,8 +24,6 @@ All Cypress tests need to pass for the app to be published.
 ### Cypress tests to follow up on (the tests are commented out from our code base) 
 | Jira ticket | Known fail | Version | Cause (backend, frontend, test) |
 | ------------|:-------------:|:-------------:|:-------------:|
-| DHIS2-13676 | User interacts with event working lists -> Show only events where age is between 10 and 20 using the filter | 38, 39 | Backend 
-| DHIS2-13799 | Developer facing tests for user interaction with Tei working lists -> Show teis ordered descendingly by first name  | 38, 39 | Backend |
 | DHIS2-13960 | User interacts with tei working lists -> Show only teis with active enrollments and unassinged events using the filter | 39 | Backend
 | DHIS2-14837 | User creates a new entries from the registration page -> New person in Tracker Program > Submitting the form with empty visit date throws validation error  | 40 | Frontend
 | DHIS2-10215 | User adds events -> User adds event with relationship to new person in the malaria case registration program  | 40 | Backend
