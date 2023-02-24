@@ -25,7 +25,7 @@ All Cypress tests need to pass for the app to be published.
 | Jira ticket | Known fail | Version | Cause (backend, frontend, test) |
 | ------------|:-------------:|:-------------:|:-------------:|
 | DHIS2-13960 | User interacts with tei working lists -> Show only teis with active enrollments and unassinged events using the filter | 39 | Backend
-| DHIS2-14837 | User creates a new entries from the registration page -> New person in Tracker Program > Submitting the form with empty visit date throws validation error  | 40 | Frontend
+| DHIS2-14837 | User creates a new entries from the registration page -> New person in Tracker Program > Submitting the form with empty visit date throws validation error  | 38-40 | Frontend
 | DHIS2-10215 | User adds events -> User adds event with relationship to new person in the malaria case registration program  | 40 | Backend
 | DHIS2-10215 | User interacts with Search page -> Searching using attributes in Tracker Program returns no results  | 40 | Backend
 | DHIS2-10215 | User searches for existing TEInstance in the context of adding a relationship -> Searching using attributes in Tracker Program domain has disabled pagination  | 40 | Backend
