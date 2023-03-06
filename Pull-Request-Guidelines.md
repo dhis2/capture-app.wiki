@@ -30,5 +30,7 @@ All Cypress tests need to pass for the app to be published.
 | DHIS2-10215 | User interacts with Search page -> Searching using attributes in Tracker Program returns no results  | 40 | Backend
 | DHIS2-10215 | User searches for existing TEInstance in the context of adding a relationship -> Searching using attributes in Tracker Program domain has disabled pagination  | 40 | Backend
 | DHIS2-10215 | User searches for existing TEInstance in the context of adding a relationship -> Searching using attributes in TEType domain has disabled pagination  | 40 | Backend
-
+|  | User can navigate back and forward between the enrollment event edit page and the enrollment page  | 40 | Frontend
+|  | User can save a Sputum smear microscopy test without completing  | 40 | Frontend
+|  | User can complete a Lab monitoring Event  | 40 | Frontend
 
