@@ -33,13 +33,3 @@ All Cypress tests need to pass for the app to be published.
 |  | User can navigate back and forward between the enrollment event edit page and the enrollment page  | 40 | Frontend
 |  | User can save a Sputum smear microscopy test without completing  | 40 | Frontend
 |  | User can complete a Lab monitoring Event  | 40 | Frontend
-| DHIS2-15342 | The user can save a program stage working list, based on a TEI working list configuration  | 41 | Frontend
-| DHIS2-15342 | The Program stage working list configuration is kept when changing the org unit  | 41 | Frontend
-| DHIS2-15342 | The user can filter the events by scheduledAt date | 41 | Frontend
-| DHIS2-15342 | The user creates, updates and deletes a Program stage custom working list | 41 | Frontend
-| DHIS2-15342 | While in a program stage working list, the user can filter by both TEA and data elements | 41 | Frontend
-| DHIS2-15342 | While in a program stage working list, the user can sort by both TEA and data elements | 41 | Frontend
-| DHIS2-15342 | The user can open and select a program stage filter | 41 | Frontend
-| DHIS2-15342 | The user can delete a Program stage working list right immediately after creating it. | 41 | Frontend
-| DHIS2-15342 | The Program stage custom working can be shared | 41 | Frontend
-
