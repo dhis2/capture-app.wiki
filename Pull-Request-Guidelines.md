@@ -33,8 +33,3 @@ All Cypress tests need to pass for the app to be published.
 |  | User can navigate back and forward between the enrollment event edit page and the enrollment page  | 40 | Frontend
 |  | User can save a Sputum smear microscopy test without completing  | 40 | Frontend
 |  | User can complete a Lab monitoring Event  | 40 | Frontend
-| TECH-1616 | User opens the default working list for a tracker program | 38, 39, 40 | Frontend
-| TECH-1616 | Show next page | 38, 39, 40 | Frontend
-| TECH-1616 | Show next page then previous page | 38, 39, 40 | Frontend
-| TECH-1616 | Show next page then first page | 38, 39, 40 | Frontend
-| TECH-1616 | Show 10 rows per page | 38, 39, 40 | Frontend
