@@ -33,3 +33,6 @@ All Cypress tests need to pass for the app to be published.
 |  | User can navigate back and forward between the enrollment event edit page and the enrollment page  | 40 | Frontend
 |  | User can save a Sputum smear microscopy test without completing  | 40 | Frontend
 |  | User can complete a Lab monitoring Event  | 40 | Frontend
+| DHIS2-15834 | User can view the list of events  | 41 | Frontend
+| DHIS2-15834 | User can sort the list of events  | 41 | Frontend
+| DHIS2-15834 | User can see the enrollment details | 41 | Frontend
