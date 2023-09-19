@@ -36,4 +36,3 @@ All Cypress tests need to pass for the app to be published.
 | [DHIS2-15814](https://dhis2.atlassian.net/browse/DHIS2-15814) | User can view the list of events  | 41 | Frontend
 | [DHIS2-15814](https://dhis2.atlassian.net/browse/DHIS2-15814) | User can sort the list of events  | 41 | Frontend
 | [DHIS2-15814](https://dhis2.atlassian.net/browse/DHIS2-15814) | User can see the enrollment details | 41 | Frontend
-| [TECH-1642](https://dhis2.atlassian.net/browse/TECH-1642) | While in a program stage working list, the user can sort by both TEA and data elements | 41, 40 | Frontend
