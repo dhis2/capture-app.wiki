@@ -38,4 +38,3 @@ All Cypress tests need to pass for the app to be published.
 | [DHIS2-15814](https://dhis2.atlassian.net/browse/DHIS2-15814) | User can see the enrollment details | 41 | Frontend
 | [DHIS2-16010](https://dhis2.atlassian.net/browse/DHIS2-16010) | Main page > Url with invalid program id | 41 | Frontend
 | [TECH-1662](https://dhis2.atlassian.net/browse/TECH-1662) | User with search scope access tries to access an enrollment in a protected program | 41 | Frontend
-| [DHIS2-16596](https://dhis2.atlassian.net/browse/DHIS2-16499)| Go to enrollment event when Open data entry form after enrollment is checked |41 | Backend
