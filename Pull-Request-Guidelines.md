@@ -40,14 +40,14 @@ All Cypress tests need to pass for the app to be published.
 | [TECH-1662](https://dhis2.atlassian.net/browse/TECH-1662) | User with search scope access tries to access an enrollment in a protected program | 41 | Frontend
 | | Searching using zip code range and name values as attributes | 41, 40 | |
 | | User searches for existing TEInstance in the context of adding a relationship > Searching using ip code range values as attributes | 41, 40 | |
-| | User interacts with event working lists > Show next page | 42 | |
-| | User interacts with event working lists > Show next page then previous page | 42 | |
-| | User interacts with event working lists > Show next page then first page | 42 | |
-| | User interacts with event working lists > Show events ordered ascendingly by report date | 42 | |
-| | The user interacts with the widgets on the enrollment edit event > User can see note on edit event page edit mode| 42 | |
-| | User interacts with the Enrollment New Event Workspace > User can add a new event and complete the enrollment | 42 | |
-| | User adds events > User adds event in the malaria case registration program | 42 | |
-| | User adds events > User adds event with relationship to existing person in the malaria case registration program | 42 | |
-| | Hidden program stage > The user cannot add an event in a hidden program stage | 42 | |
+| [DHIS2-17512](https://dhis2.atlassian.net/browse/DHIS2-17512) | User interacts with event working lists > Show next page | 42 | |
+| [DHIS2-17512](https://dhis2.atlassian.net/browse/DHIS2-17512) | User interacts with event working lists > Show next page then previous page | 42 | |
+| [DHIS2-17512](https://dhis2.atlassian.net/browse/DHIS2-17512) | User interacts with event working lists > Show next page then first page | 42 | |
+|[DHIS2-17512](https://dhis2.atlassian.net/browse/DHIS2-17512) | User interacts with event working lists > Show events ordered ascendingly by report date | 42 | |
+|[DHIS2-17512](https://dhis2.atlassian.net/browse/DHIS2-17512) | The user interacts with the widgets on the enrollment edit event > User can see note on edit event page edit mode| 42 | |
+|[DHIS2-17512](https://dhis2.atlassian.net/browse/DHIS2-17512) | User interacts with the Enrollment New Event Workspace > User can add a new event and complete the enrollment | 42 | |
+|[DHIS2-17512](https://dhis2.atlassian.net/browse/DHIS2-17512) | User adds events > User adds event in the malaria case registration program | 42 | |
+|[DHIS2-17512](https://dhis2.atlassian.net/browse/DHIS2-17512) | User adds events > User adds event with relationship to existing person in the malaria case registration program | 42 | |
+|[DHIS2-17512](https://dhis2.atlassian.net/browse/DHIS2-17512) | Hidden program stage > The user cannot add an event in a hidden program stage | 42 | |
 
 
