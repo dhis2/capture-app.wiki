@@ -41,6 +41,6 @@ All Cypress tests need to pass for the app to be published.
 | | Searching using zip code range and name values as attributes | 41, 40 | |
 | | User searches for existing TEInstance in the context of adding a relationship > Searching using ip code range values as attributes | 41, 40 | |
 |[DHIS2-17516](https://dhis2.atlassian.net/browse/DHIS2-17516) | User interacts with event working lists > Show events ordered ascendingly by report date | 42 | Frontend |
-| | The user interacts with the widgets on the enrollment edit event > User can see note on edit event page edit mode| 42 | Frontend |
+| [DHIS2-17613](https://dhis2.atlassian.net/browse/DHIS2-17613)| The user interacts with the widgets on the enrollment edit event > User can see note on edit event page edit mode| 42 | Frontend |
 
 
