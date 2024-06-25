@@ -21,12 +21,4 @@ The Cypress end-to-end tests run against a real backend instance. If the API has
 
 All Cypress tests need to pass for the app to be published.
 
-### Cypress tests to follow up on (the tests are commented out from our code base) 
-| Jira ticket | Known fail | Version | Cause (backend, frontend, test) |
-| ------------|:-------------:|:-------------:|:-------------:|
-|  | User can navigate back and forward between the enrollment event edit page and the enrollment page  | 40 | Frontend
-|  | User can save a Sputum smear microscopy test without completing  | 40 | Frontend
-|  | User can complete a Lab monitoring Event  | 40 | Frontend
-|[DHIS2-17516](https://dhis2.atlassian.net/browse/DHIS2-17516) | User interacts with event working lists > Show events ordered ascendingly by report date | 42 | Frontend |
-
 
