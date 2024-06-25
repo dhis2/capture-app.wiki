@@ -33,14 +33,6 @@ All Cypress tests need to pass for the app to be published.
 |  | User can navigate back and forward between the enrollment event edit page and the enrollment page  | 40 | Frontend
 |  | User can save a Sputum smear microscopy test without completing  | 40 | Frontend
 |  | User can complete a Lab monitoring Event  | 40 | Frontend
-| [DHIS2-15814](https://dhis2.atlassian.net/browse/DHIS2-15814) | User can view the list of events  | 41 | Frontend
-| [DHIS2-15814](https://dhis2.atlassian.net/browse/DHIS2-15814) | User can sort the list of events  | 41 | Frontend
-| [DHIS2-15814](https://dhis2.atlassian.net/browse/DHIS2-15814) | User can see the enrollment details | 41 | Frontend
-| [DHIS2-16010](https://dhis2.atlassian.net/browse/DHIS2-16010) | Main page > Url with invalid program id | 41 | Frontend
-| [TECH-1662](https://dhis2.atlassian.net/browse/TECH-1662) | User with search scope access tries to access an enrollment in a protected program | 41 | Frontend
-| | Searching using zip code range and name values as attributes | 41, 40 | |
-| | User searches for existing TEInstance in the context of adding a relationship > Searching using ip code range values as attributes | 41, 40 | |
 |[DHIS2-17516](https://dhis2.atlassian.net/browse/DHIS2-17516) | User interacts with event working lists > Show events ordered ascendingly by report date | 42 | Frontend |
-| [DHIS2-17613](https://dhis2.atlassian.net/browse/DHIS2-17613)| The user interacts with the widgets on the enrollment edit event > User can see note on edit event page edit mode| 42 | Frontend |
 
 
