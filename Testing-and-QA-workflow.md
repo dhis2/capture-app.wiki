@@ -8,15 +8,13 @@ For PRs that will be merged to master (either directly or through a temporary br
 
 The app will be deployed to Netlify no matter if the tests are successful or not. It will be up to the dev to decide whether to wait for successful Cypress tests before moving on to step 2 (in theory it makes sense to only deploy up on successful Cypress testing, but we opted not to add another wait period for the dev here. The failed tests will be caught eventually).
 
-For backport PRs, you should add the "preview" label to deploy to Netlify (there is no additional backends to run Cypress tests against).
-
 ### 2. Move JIRA-ticket to testing
 
-After all PRs have been dealt with in the previous step (including backports), move the JIRA-ticket to testing and assign it to QA (Geetha).
+After all PRs have been dealt with in the previous step, move the JIRA-ticket to testing and assign it to QA (Geetha).
 
 ### 3.1 Successful QA testing
 
-QA will assign the ticket back to the dev and add a comment (about the successful testing). Dev will merge the PRs (including backports) and finally set the JIRA-ticket to “Done”.
+QA will assign the ticket back to the dev, add a comment (about the successful testing), and set the JIRA-ticket to “Ready to release”. Dev will merge the PRs (including backports) and finally set the JIRA-ticket to “Done”.
 
 ### 3.2 Unsuccessful QA testing / Needs update
 
