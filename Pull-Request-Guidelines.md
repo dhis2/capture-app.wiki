@@ -21,4 +21,8 @@ The Cypress end-to-end tests run against a real backend instance. If the API has
 
 All Cypress tests need to pass for the app to be published.
 
+# Dependabot PRs
 
+Dependabot will automatically open pull requests to keep dependencies up-to-date. These PRs will have to be reviewed by developers.
+
+The developers will have to determine, on a case-by-case basis, if running cypress tests against all backend versions is needed. Use  label "e2e-tests" to run them or label "skip-e2e-tests" to skip.
