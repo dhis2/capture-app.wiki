@@ -23,7 +23,7 @@ CYPRESS_dhis2BaseUrl=[YOUR_URL]
 CYPRESS_dhis2InstanceVersion=[YOUR_VERSION]
 ```
 
-Replace `[YOUR_URL]` with the URL to the instance, for example `https://test.e2e.dhis2.org/ca-test-dev`
+Replace `[YOUR_URL]` with the URL to the instance, for example `https://e2e.im.dhis2.org/tracker-dev`
 
 Replace `[YOUR_VERSION]` with the instance version, for example `2.40`
 
